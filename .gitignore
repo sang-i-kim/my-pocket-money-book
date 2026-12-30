@@ -1,0 +1,5 @@
+# 개인 거래 내역은 GitHub에 올리지 않는다
+/data/
+/backups/
+__pycache__/
+*.pyc
